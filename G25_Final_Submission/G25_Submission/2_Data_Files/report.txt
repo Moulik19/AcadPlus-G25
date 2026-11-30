@@ -1,0 +1,25 @@
+ACADPULSE DIAGNOSTIC PERFORMANCE & DEBARMENT REPORT
+====================================================================
+Courses Tracked: 4    Attendance Cutoff: 75%
+Overall Normalized Internal Average: 61.75%
+
+Course           Norm Int%  Attend%  Risk Classification
+--------------------------------------------------------------------
+2026CSAE100         83.00%   85.00%  GREEN: ON TRACK
+2026MATH101         45.00%   60.00%  RED: DEBARMENT RISK
+2026PHYS102         89.00%   96.00%  GREEN: ON TRACK
+2026CHEM103         30.00%   66.67%  RED: DEBARMENT RISK
+
+Priority Risk Ranking & Goal-Seek Summary:
+  1. 2026CHEM103 [RED: DEBARMENT RISK, Urgency 42.5]
+     Attendance: Must attend 10 consecutive lecture(s) to hit 75%.
+     Pass Goal : Score at least 50.0/100 (50.0%) in End-Sem.
+  2. 2026MATH101 [RED: DEBARMENT RISK, Urgency 37.5]
+     Attendance: Must attend 18 consecutive lecture(s) to hit 75%.
+     Pass Goal : Score at least 35.0/100 (35.0%) in End-Sem.
+  3. 2026CSAE100 [GREEN: ON TRACK, Urgency 0.0]
+     Attendance: Can safely skip up to 5 upcoming lecture(s).
+     Pass Goal : Target grade already secured from internal assessments.
+  4. 2026PHYS102 [GREEN: ON TRACK, Urgency 0.0]
+     Attendance: Can safely skip up to 7 upcoming lecture(s).
+     Pass Goal : Target grade already secured from internal assessments.
